@@ -2,7 +2,7 @@
 
 Add to composer:
 
-    composer require "pmdevelopment/yubikey-otp-bundle" "dev-master"
+    composer require "pmdevelopment/yubikey-otp-bundle" "^1.0.0"
 
 
 Add to kernel:
